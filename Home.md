@@ -2,7 +2,7 @@
 This REST API is designing and collaborating with the Runner Tracking Application. The API is used for tracking a specific runner's running information such as their running distance, duration, heart rate, location (lat/long) etc..  
 
 ## Requirements
-* Please check the [Requirement.md](./Project_Log/Requirement.md) for more detail 
+* Please check the [Requirement.md](https://github.com/slam9z/CS504-Homework-1/tree/master/Project_Log/Requirement.md) for more detail 
 ##### Features Summary
 * Add one or more Running Information  
 * Delete By RunningId
@@ -13,7 +13,7 @@ This REST API is designing and collaborating with the Runner Tracking Applicatio
     3. RunningId: should be a valid UUID/GUID format
 
 #### Development:
-![Based on](./Project_Log/images/SpringBoot_Rest_docker.png)
+![Based on](https://github.com/slam9z/CS504-Homework-1/tree/master/Project_Log/images/SpringBoot_Rest_docker.png)
 - Language: Java 1.8
 - Framework: SpringBoot
     * Spring Data JPA
